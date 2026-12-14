@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS tasques (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    titol TEXT NOT NULL,
+    feta INTEGER NOT NULL DEFAULT 0 CHECK (feta IN (0, 1)),
+    creada TEXT NOT NULL DEFAULT (datetime('now'))
+);

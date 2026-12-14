@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Base de dades SQLite
+backend/app.db
+backend/instance/
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Entorn i secrets
+.env
+.env.*
+!.env.example
+.opencode/keys/*.txt
+
+# Editors i sistema
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
