@@ -6,6 +6,8 @@ Harnès mínim per aprendre a treballar amb agents, MCP, ordres personalitzades 
 - **Frontend**: Vite + React 19 + CSS bàsic.
 - **Harnès**: quatre agents, un MCP, cinc ordres i un plugin.
 
+Els exercicis pràctics amb els prompts per enviar a cada agent són a [PROMPTS.md](PROMPTS.md).
+
 ## Requisits
 
 - Python 3.11 o superior.
@@ -44,6 +46,7 @@ Obre <http://localhost:5173>. Vite fa de proxy de `/api` cap a Flask, així que 
 │   ├── requirements.txt
 │   └── tests/test_api.py      # tests de l'API
 ├── pytest.ini                 # testpaths i pythonpath=backend
+├── PROMPTS.md                 # prompts dels exercicis
 ├── frontend/                  # SPA React + CSS bàsic
 │   ├── vite.config.js         # proxy /api -> :5000
 │   └── src/App.jsx
